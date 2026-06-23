@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapket Embed Showcase</title>
+  
+  <!-- Premium Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+Hebrew:wght@400;700;900&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --card-bg: #FFFFFF;
+      --text-main: #1A1A1A;
+      --text-muted: #707070;
+      --accent: #000000;
+      --border: rgba(0, 0, 0, 0.05);
+      --shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: 'Inter', 'Noto Sans Hebrew', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.5;
+    }
+
+    header {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 60px 24px 40px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      background: var(--accent);
+      color: #FFF;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 42px;
+      font-weight: 900;
+      margin: 0 0 16px;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      font-style: italic;
+    }
+
+    p.subtitle {
+      font-size: 16px;
+      color: var(--text-muted);
+      margin: 0 auto;
+      max-width: 600px;
+      font-weight: 500;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .section-title {
+      font-size: 18px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin: 0 0 20px;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 8px;
+      display: inline-block;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 32px;
+      padding: 32px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    @media (min-width: 768px) {
+      .grid-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 24px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+    }
+
+    footer a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 800;
+    }
+  </style>
+
+  <!-- Load Mapket Embed Script -->
+  <script src="https://mapket-prod-64352543338.europe-west3.run.app/embed.js"></script>
+</head>
+<body>
+
+  <header>
+    <div class="badge">תצוגת אינטגרציה</div>
+    <h1>MAPKET EMBED SHOWCASE</h1>
+    <p class="subtitle">עמוד הדגמה רשמי המדמה הטמעה של רכיבי מפה ויוצרים באתרי שותפים (Wix, WordPress, Webflow, וכו׳).</p>
+  </header>
+
+  <main>
+    <!-- 1. Full Guide Embed -->
+    <section>
+      <div class="section-title">מדריך מלא (Full Page Mode)</div>
+      <div class="card">
+        <mapket-guide list-id="madrid-gill" mode="full" lang="he"></mapket-guide>
+      </div>
+    </section>
+
+    <div class="grid-2">
+      <!-- 2. Creator Profile Embed -->
+      <section>
+        <div class="section-title">פרופיל יוצר (Creator Embed)</div>
+        <div class="card">
+          <mapket-creator handle="ggbushi" lang="he"></mapket-creator>
+        </div>
+      </section>
+
+      <!-- 3. Compact Guide Embed -->
+      <section>
+        <div class="section-title">מדריך מצומצם (Compact Mode)</div>
+        <div class="card">
+          <mapket-guide list-id="madrid-gill" mode="compact" lang="he"></mapket-guide>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    מופעל על ידי <a href="https://mapket.co" target="_blank">MAPKET</a> © 2026
+  </footer>
+
+</body>
+</html>
